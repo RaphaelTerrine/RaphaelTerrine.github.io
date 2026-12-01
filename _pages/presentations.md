@@ -10,6 +10,11 @@ title: "Presentations"
 ###### Talks
 
 - *Convergence of a numerical scheme for solving an inverse problem : Application to tsunami reconstruction*,
+01-02 December 2026,
+[PYXIS](https://pyxis2026.sciencesconf.org/),
+[Slides](/assets/files/main_pyxis.pdf)
+
+- *Convergence of a numerical scheme for solving an inverse problem : Application to tsunami reconstruction*,
 26-28 Août 2026,
 [Wave-Ned](https://www.tudelft.nl/evenementen/2026/ewi/diam/wave-ned),
 [Slides](/assets/files/main_delft.pdf)

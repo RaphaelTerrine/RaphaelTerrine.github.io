@@ -17,4 +17,5 @@ Working on a paper on a Friedrichs' framework for the tsunami identification pro
 
 ##### Recent actualities    
 
+I am temporarly a research engineer in the INRIA team Ananke working on the linking of two libraries to solve an inverse problem using dynamic programmation.
 I am currently looking for a post-doc in Inverse Problems, Optimal Control, PDE analysis and Numerical analysis.
